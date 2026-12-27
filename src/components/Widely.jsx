@@ -21,7 +21,7 @@ export default function Widely() {
         <a href={play}>Google Play ↗</a>
         <a href={apple}>App Store ↗</a>
       </div>
-      <p className="mt-2 text-sm text-teal-900">Available on both iOS and Android.</p>
+      <p className="mt-2 text-sm text-teal-900">Live on the App Store and Google Play, with 1,700+ users across 50+ countries.</p>
     </div>
     <figure className="self-center px-5 pb-6 md:pt-6">
       <div className="flex items-center justify-center gap-2">
