@@ -8,7 +8,14 @@ export default function Widely() {
     <div className="p-6 md:p-9 self-center">
       <p className="eyebrow">Live product · iOS &amp; Android</p>
       <h3 className="text-3xl font-semibold mt-3">Widely Mobile</h3>
-      <p className="my-4">Widely lets people manage several phone numbers in one app. They can choose which number to call from, make internet calls and send messages.</p>
+      <dl className="grid grid-cols-3 gap-2 my-5 py-4 border-y border-teal-800/20">
+        {[['Users','1,700+'],['Countries','50+'],['UK team members','5']].map(([label,value]) =>
+          <div key={label} className="flex flex-col-reverse justify-end">
+            <dt className="text-xs mt-1">{label}</dt>
+            <dd className="text-xl sm:text-2xl font-bold">{value}</dd>
+          </div>)}
+      </dl>
+      <p className="my-4">Widely lets people manage several phone numbers in one app. Users can choose which number to call from and connect their own AI assistant to make calls and send texts.</p>
       <p>I work on the calling experience, from designing interfaces to building features in Swift and Kotlin. I test changes, track down bugs and have helped bring the app to both stores.</p>
       <div className="mt-5 flex flex-wrap gap-x-5 gap-y-2 font-semibold underline underline-offset-4">
         <a href={play}>Google Play ↗</a>

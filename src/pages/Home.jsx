@@ -10,7 +10,8 @@ const highlights = [
     visual: <div className="flex gap-3 justify-center bg-[#ceece5] pt-5 h-full">
       {['calls','identity'].map(name => <img key={name} className="w-[34%] self-start rounded-xl shadow-md" src={'/projects/widely/'+name+'.png'} alt="" />)}
     </div>,
-    summary: 'I design and build calling features in Swift and Kotlin for a live app with 1,000+ Android downloads.',
+    summary: 'I design and build calling features in Swift and Kotlin for 1,700+ users across 50+ countries.',
+    badge: 'Swift Mobile Solutions · UKAI Rising Star shortlist 2026',
     action: 'See my contribution', to: '/projects#widely',
   },
   {
@@ -34,15 +35,16 @@ export default function Home() {
       <section id="work" className="scroll-mt-12">
         <p className="eyebrow">Selected work</p>
         <h2 className="text-3xl font-semibold mt-3">From interface design to production code</h2>
-        <p className="mt-4 mb-7 max-w-2xl text-slate-700">At SwiftMobile Solutions, I work across roughly 30 repositories. I design user flows, build React interfaces and connect them to Python services, REST APIs and SQL databases.</p>
+        <p className="mt-4 mb-7 max-w-2xl text-slate-700">At Swift Mobile Solutions, I work across roughly 30 repositories. I design user flows, build React interfaces and connect them to Python services, REST APIs and SQL databases.</p>
         <div className="grid md:grid-cols-3 gap-5">
-          {highlights.map(({title, category, visual, summary, action, to}) =>
+          {highlights.map(({title, category, visual, summary, badge, action, to}) =>
             <Link key={title} to={to} className="group flex flex-col rounded-2xl bg-white border border-slate-200 overflow-hidden hover:shadow-lg transition-shadow">
               <div className="aspect-video overflow-hidden">{visual}</div>
               <div className="p-5 flex flex-col flex-1">
                 <p className="eyebrow">{category}</p>
                 <h3 className="text-2xl font-semibold mt-2">{title}</h3>
                 <p className="mt-3 mb-5 text-slate-700 flex-1">{summary}</p>
+                {badge && <span className="mb-4 self-start rounded-lg bg-teal-50 px-3 py-2 text-xs font-semibold text-teal-900">{badge}</span>}
                 <span className="font-semibold underline underline-offset-4 group-hover:text-teal-700">{action} →</span>
               </div>
             </Link>)}

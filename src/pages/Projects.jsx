@@ -12,13 +12,13 @@ const work = [
     description: 'I helped build the site where travellers compare SIM and eSIM options and check international rates. I also helped set up Widely’s Amazon Seller account to sell eSIMs.',
   },
   {
-    title: 'SwiftMobile Solutions',
+    title: 'Swift Mobile Solutions',
     links: [
       ['Visit Swift Platform', 'https://swiftmobilesolutions.com/'],
       ['Partner portal sign-in', 'https://portal.swiftmobilesolutions.com/login'],
     ],
     area: 'Corporate website',
-    description: 'I worked on the corporate website for SwiftMobile Solutions. The site now shows mobile operators how to offer coverage across networks.',
+    description: 'I worked on the corporate website for Swift Mobile Solutions. The site now shows mobile operators how to offer coverage across networks.',
   },
 ];
 
@@ -39,10 +39,19 @@ export default function Projects() {
       </nav>
       <section id="software" className="scroll-mt-8">
         <h2 className="text-3xl font-semibold mb-4">Software &amp; Mobile</h2>
-        <p className="eyebrow">SwiftMobile Solutions · Current role</p>
+        <p className="eyebrow">Swift Mobile Solutions · Current role</p>
       <p className="mt-3 mb-7 max-w-2xl text-slate-600">
-        I started at UVM Soft and moved with my team to SwiftMobile Solutions. I design and build features for Widely and Swiftcom across iOS, Android and the web. I work in Swift and Kotlin on mobile and use React, Python, SQL and REST APIs across a codebase of around 30 repositories.
+        I started at UVM Soft and moved with my team to Swift Mobile Solutions. I design and build features for Widely and Swiftcom across iOS, Android and the web. I work in Swift and Kotlin on mobile and use React, Python, SQL and REST APIs across a codebase of around 30 repositories.
       </p>
+      <aside className="mb-5 rounded-2xl border border-teal-800/20 p-5 flex gap-4 items-start">
+        <svg aria-hidden="true" className="w-7 h-7 shrink-0 text-teal-800" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinejoin="round">
+          <path d="M6 3h12v6a6 6 0 0 1-12 0ZM6 5H2v2a5 5 0 0 0 5 5M18 5h4v2a5 5 0 0 1-5 5M12 15v6M7 21h10"/>
+        </svg>
+        <div>
+          <h3 className="font-semibold text-lg">UKAI Sovereign AI Awards 2026</h3>
+          <p>Swift Mobile Solutions was shortlisted for the Rising Star Award. I’m one of five people on the UK team.</p>
+        </div>
+      </aside>
       <Widely />
       <div className="grid md:grid-cols-2 gap-6">
         {[
