@@ -11,6 +11,16 @@ export default function UXCaseStudy() {
   return <ProjectPage title="HabitHero" type="research"
     overview="How can people see the progress they’re making and share it on their own terms? I explored that question in a 2023 UX project at King’s College London."
     technologies={['User research','Journey mapping','Figma','Usability testing']}>
+    <section className="mb-8 rounded-xl bg-teal-50 p-5 text-navy">
+      <h2 className="text-2xl font-semibold">HabitHero prototypes</h2>
+      <p className="my-3">Compare the early screen layouts with the refined interface in Figma.</p>
+      <div className="flex flex-wrap gap-x-6 gap-y-2 font-semibold underline underline-offset-4">
+        <a className="py-2" target="_blank" rel="noopener noreferrer"
+          href="https://www.figma.com/design/0RknBgtlxHWsf5yszmqoxM/HabitHero-Mid-Fi-prototype?m=auto&amp;t=FfHMuv8f5rTAUNSX-1">Mid-fidelity prototype ↗</a>
+        <a className="py-2" target="_blank" rel="noopener noreferrer"
+          href="https://www.figma.com/design/GQSze3mApWBdMYYNBz8HvA/HabitHero-High-Fidelity-Prototype?m=auto&amp;t=FfHMuv8f5rTAUNSX-1">High-fidelity prototype ↗</a>
+      </div>
+    </section>
     {stages.map(([name,id,text],i)=>
       <section className="mb-8" key={id}>
         <h2 className="text-2xl font-semibold mb-2 text-navy">0{i+1} · {name}</h2>
