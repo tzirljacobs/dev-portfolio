@@ -69,3 +69,23 @@ body {background:#faf9f3;color:#073e42;font-family:Arial,sans-serif}
   .showcase span{font-size:14px;margin:24px 16px 0}
 }
 .hero-roles{letter-spacing:.07em;line-height:1.65}.hero-roles span{white-space:nowrap}
+.top{background:radial-gradient(ellipse at 88% 47%,#096c68,transparent 52%),#003739;color:#fffaf1;overflow:hidden}
+.top .mast,.numbers{border-color:#ffffff35}
+.top .signature{font:700 23px Arial;letter-spacing:-1px}
+.top .signature:after{content:'.';color:#98efd6}
+.top .mast a:last-child{border:1px solid #99dec9;border-radius:50px;padding:8px 17px;color:#acffe3}
+.hero-roles,.intro em,.numbers strong{color:#a2efd7}
+.hero-roles{font-size:11px;letter-spacing:.045em}
+.intro .lede{color:#e0eeea;margin-bottom:20px}
+.intro .mb-5{color:#c4deda;margin-bottom:30px}
+.intro .explore{background:#a2efd7;color:#003739}
+.showcase{background:none;overflow:visible;padding:0}
+.devices{aspect-ratio:1.28}
+.laptop{width:94%;left:7%;top:2%;rotate:-4deg;box-shadow:0 25px 45px #001d2190}
+.laptop:after{display:none}
+.phone{width:29%;right:auto;left:-1%;bottom:0;rotate:5deg;box-shadow:0 16px 28px #001d2180}
+.showcase span{justify-content:end;gap:22px;font-size:14px;color:#ccfaee;margin:16px 0 0}
+.numbers{color:#e0eeea}
+.numbers strong{font:600 18px Arial;letter-spacing:-.4px}
+@media(min-width:801px){.intro h1{font-size:min(4.75vw,60px)}.intro{padding:74px 0}}
+@media(max-width:800px){.top .mast a:last-child{padding:5px 9px}.top .signature{font-size:18px}.showcase{max-width:470px;margin:42px auto 10px;width:94%}.hero-roles{font-size:10px}.intro h1{font-size:min(10.7vw,64px)}.numbers{gap:7px}.showcase span{justify-content:center;margin-top:24px}}

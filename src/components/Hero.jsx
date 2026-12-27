@@ -17,7 +17,7 @@ export default function Hero(){
       <div className="showcase">
         <div className="devices">
           <a href="https://cycleaway.vercel.app/demo" className="laptop"><img src="/projects/cycleaway/demo.jpg" alt="Try the CycleAway bike rental demo" /></a>
-          <a href="/projects#widely" className="phone"><img src="/projects/widely/keypad.png" alt="Explore my work on Widely Mobile" /></a>
+          <a href="/projects#widely" className="phone"><img src="/projects/widely/calls.png" alt="Explore my work on Widely Mobile" /></a>
         </div>
         <span><a href="https://cycleaway.vercel.app/demo">CycleAway ↗</a><a href="/projects#widely">Widely Mobile →</a></span>
       </div>

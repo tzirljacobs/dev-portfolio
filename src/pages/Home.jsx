@@ -1,3 +1,4 @@
+import Navbar from '../components/Navbar';
 import UXQualification from '../components/UXQualification';
 import React from 'react';
 import { Link } from 'react-router-dom';
@@ -28,7 +29,7 @@ const highlights = [
 
 export default function Home() {
   return <>
-    <Hero />
+    <div className="top"><Navbar /><Hero /></div>
     <main className="frame py-12">
       <section id="work" className="scroll-mt-12">
         <p className="eyebrow">Selected work</p>
@@ -52,7 +53,7 @@ export default function Home() {
           <Link className="underline" to="/projects#graphic-design">Graphic design gallery</Link>
         </div>
       </section>
-      <section className="mt-12 rounded-2xl p-7 bg-[#f5e6dc]">
+      <section className="mt-12 rounded-2xl p-7 bg-[#d6efe6]">
         <h2 className="font-serif text-3xl">How teaching art shapes my design work</h2>
         <p className="mt-3 mb-5 max-w-2xl">When I led a school art department, I taught students to guide the viewer’s eye. Today I use contrast, colour and spacing to help people find the next step on a screen.</p>
         <div className="flex flex-wrap gap-5 font-semibold underline">
