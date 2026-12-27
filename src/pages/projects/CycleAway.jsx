@@ -6,6 +6,7 @@ export default function CycleAway() {
   const projectData = {
     title: 'CycleAway Rental App',
     type: 'fullstack',
+    sourceLink: 'https://github.com/tzirljacobs/cycleaway',
     overview: 'I built CycleAway with React and Supabase. Customers can find bikes and manage rentals, while staff use a dashboard to manage bookings and inventory.',
     sections: [
       {

@@ -20,6 +20,7 @@ export default function ProjectPage({
   sections = [],
   technologies = [],
   liveLink,
+  sourceLink,
   liveLinkText = 'Visit Live Site',
   images = [],
 }) {
@@ -102,7 +103,14 @@ export default function ProjectPage({
           </div>
         </div>
 
-        {/* Live Link */}
+        {sourceLink && (
+          <div className="mb-4 text-center">
+            <a href={sourceLink} target="_blank" rel="noopener noreferrer"
+              className="inline-block rounded-lg border border-teal-800 px-5 py-3 font-semibold text-teal-900 hover:bg-teal-50">
+              View source on GitHub ↗
+            </a>
+          </div>
+        )}
         {liveLink && (
           <div className="flex justify-center">
             <a
