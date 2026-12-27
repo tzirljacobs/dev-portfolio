@@ -3,7 +3,7 @@ import ProjectPage from '../../components/ProjectPage';
 
 export default function AIComparator() {
   const projectData = {
-    title: 'AI design tool finder',
+    title: 'AI Design Tool Finder',
     type: 'website',
     sourceLink: 'https://github.com/tzirljacobs/ai-design-tools-comparator',
     overview: 'I built a searchable catalogue of AI design tools so designers can compare options by task and budget.',

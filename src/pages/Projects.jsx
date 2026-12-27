@@ -52,7 +52,7 @@ export default function Projects() {
             detail: 'Book a bike, try checkout and reset your booking. The demo uses sample data and needs no personal details or payment.',
           },
           {
-            name: 'AI design tool finder', slug: 'ai-comparator', image: 'main',
+            name: 'AI Design Tool Finder', slug: 'ai-comparator', image: 'main',
             url: 'https://ai-design-tools-comparator.vercel.app/', action: 'Explore the tools',
             detail: 'Search 47 tools by task and budget, compare up to three side by side and export filtered results as a CSV.',
           },
